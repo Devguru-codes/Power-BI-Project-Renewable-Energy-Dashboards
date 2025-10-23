@@ -1,4 +1,4 @@
-Renewable Energy Analysis Dashboards - Power BI Project
+# Renewable Energy Analysis Dashboards - Power BI Project
 This repository contains a comprehensive set of Power BI dashboards dedicated to the analysis of renewable energy trends across the globe. These visualizations provide insights into production, consumption, and capacity for various renewable energy sources over time and across different countries and regions.
 
 🌟 Overview
