@@ -1,82 +1,82 @@
-# Renewable Energy Analysis Dashboards - Data Analysis & Power BI Project
-This repository contains a comprehensive set of Power BI dashboards dedicated to the analysis of renewable energy trends across the globe. These visualizations provide insights into production, consumption, and capacity for various renewable energy sources over time and across different countries and regions.
+# 🌍 Global Renewable Energy Analysis Dashboard
 
-🌟 Overview
-The goal of this project is to offer an interactive and detailed view of the renewable energy landscape. By leveraging data visualization, these dashboards aim to answer key questions about the growth and distribution of clean energy. This project is ideal for researchers, students, analysts, and anyone interested in the transition to sustainable energy.
+### 🚀 Project Overview
+**Role Focus:** Data Analyst | Business Analyst | Data Visualization
+**Tools:** Power BI, SQL, Python (Pandas)
 
-📊 Dashboards Included
-The Power BI file contains several dashboards, each focusing on a specific aspect of renewable energy.
+This project provides a comprehensive analysis of global renewable energy trends. By analyzing historical data from 1965 to present, I have visualized the adoption, capacity, and consumption of Solar, Wind, Hydro, Biofuel, and Geothermal energy to derive actionable business insights.
 
-1. Global Renewable Energy Overview
-A high-level summary of the global renewable energy status, including:
+---
 
-Total renewable energy consumption.
+### 1. Problem Statement & Strategic Questions
+To structure the analysis, I formulated 10 key business questions focusing on global trends, regional dominance, and the shift in energy composition. This defines the scope of the project.
 
-Average renewable share of total energy.
+![Strategic Questions](IMG-20241110-WA0001.jpg)
 
-Global installed capacity by source (Solar, Wind, Geothermal).
+---
 
-Top countries by renewable energy consumption.
+### 2. Executive Summary (Global Dashboard)
+**Business Insight:**
+The global landscape shows a massive shift towards renewables, with total consumption hitting **1M TWh**.
+*   **KPIs:** The dashboard highlights a 10.74% average renewable share of total energy.
+*   **Top Performers:** Norway and Iceland lead the world in renewable energy adoption per capita, while solar and wind show the most aggressive capacity growth.
 
-Breakdown of energy production by source.
+![Global Overview](IMG-20241113-WA0010.jpg)
 
-2. Solar Energy Analysis
-Focuses on the trends in solar power:
+---
 
-Q1: What is the trend in global solar energy consumption and capacity over time?
+### 3. Solar Energy Market Analysis
+**Trend Analysis:**
+The data reveals a classic "Hockey Stick" growth curve.
+*   **Observation:** Solar consumption remained flat until roughly 2005, after which it exploded exponentially.
+*   **Capacity vs. Consumption:** The correlation between installed capacity and consumption suggests high efficiency in the solar sector.
 
-Q2: Which countries have the highest solar energy consumption and installed capacity?
+![Solar Energy Trends](IMG-20241110-WA0002.jpg)
 
-3. Wind Energy Analysis
-Provides insights into the wind energy sector:
+---
 
-Q3: How has wind energy generation and installed capacity grown globally and regionally?
+### 4. Wind Energy: Growth & Geospatial Distribution
+**Geospatial Insight:**
+I used map visualizations to pinpoint wind energy density.
+*   **Regional Leaders:** Europe (specifically Denmark, Portugal, and Ireland) dominates the wind energy share relative to their grid size.
+*   **Growth:** Similar to solar, wind energy saw a massive adoption spike post-2000 due to technological advancements in turbine efficiency.
 
-Q4: What is the wind energy share in electricity generation by country?
+![Wind Energy Charts](IMG-20241110-WA0003.jpg)
+![Wind Energy Map](IMG-20241110-WA0004.jpg)
 
-Includes a map visualization for wind energy's share in total energy.
+---
 
-4. Hydropower and Geothermal Energy
-Analyzes trends in hydro and geothermal power:
+### 5. Hydro & Geothermal: The Stable Baseline
+**Comparative Analysis:**
+Unlike the volatile growth of Solar/Wind, Hydropower shows a steady, linear progression.
+*   **Strategic Role:** Hydropower acts as the "baseload" stability for renewable grids.
+*   **Regional Analysis:** The stacked bar chart shows that Asia and OECD nations are the primary consumers of hydroelectric power.
 
-Q5: What is the global and regional trend in hydropower consumption?
+![Hydro and Geothermal](IMG-20241110-WA0005.jpg)
 
-Q6: Which countries lead in geothermal installed capacity?
+---
 
-5. Biofuel and Modern Renewable Production
-Covers trends in biofuel and other modern renewables:
+### 6. Biofuel Production Dynamics
+**Sector Analysis:**
+Biofuel production is heavily concentrated in specific regions.
+*   **Key Drivers:** North America and OECD nations contribute the most to Biofuel production, with a sharp increase observed between 2005 and 2010, correlating with global ethanol mandates.
 
-Q7: What are the trends in biofuel production globally?
+![Biofuel Trends](IMG-20241110-WA0006.jpg)
 
-Q8: Which regions contribute most to biofuel production?
+---
 
-6. Renewable Energy in Electricity Generation
-Compares the role of renewables in electricity generation across countries:
+### 7. Comparative Country Analysis (Growth & Share)
+**Market Segmentation:**
+*   **Growth Trajectory (Ribbon Chart):** This visualization tracks the year-wise growth, showing how developing nations like China and India have rapidly climbed the ranks in renewable electricity generation.
+*   **Market Share (Bar Chart):** A deep dive into efficiency—comparing which countries rely most heavily on renewables. Norway stands out with over 68% share, serving as a model for green economies.
 
-Q9: How does renewable energy's share in electricity generation compare across countries?
+![Growth Ribbon Chart](IMG-20241110-WA0007.jpg)
+![Renewable Share Bar Chart](IMG-20241110-WA0008.jpg)
 
-Q10: Which countries have seen the most growth in renewable electricity?
+---
 
-🛠️ How to Use
-Download: Clone or download the repository.
-
-Software: You will need Power BI Desktop installed on your machine to open the .pbix file.
-
-Open: Open the .pbix file in Power BI Desktop.
-
-Interact: You can now interact with the dashboards, apply filters (like Year and Entity/Country), and explore the data.
-
-💾 Data Source
-The data for these visualizations appears to be based on the BP Statistical Review of World Energy, a comprehensive and globally recognized source for energy data.
-
-💻 Technology Stack
-Microsoft Power BI: Used for data modeling, analysis, and visualization.
-
-Power Query: Used for data cleaning and transformation.
-
-DAX (Data Analysis Expressions): Used for creating custom calculations and measures.
-
-🤝 Contributing & Feedback
-Feedback and contributions are welcome! If you have suggestions for improving the dashboards or find any issues, please open an issue in this repository.
-
-Note: To make the images appear, you need to upload them to your repository and update the image paths in this README file.
+### 💡 Conclusion
+The data validates a global energy transition.
+1.  **Investment:** Solar and Wind offer the highest velocity growth.
+2.  **Infrastructure:** Hydropower remains the critical backbone for stability.
+3.  **Opportunity:** Emerging markets are scaling infrastructure faster than developed nations did historically.
